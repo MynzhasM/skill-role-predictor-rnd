@@ -7,7 +7,7 @@ This Streamlit application converts comma-separated technical skills into a real
 - `app.py` — interactive UI for typing skills, selecting raw/normalized model, showing top-six scores and learned feature contributions.
 - `train_model.py` — trains and saves classifiers for deployment.
 - `model_runtime.py` — inference input preprocessing, source verification, training, serialization, and explanation.
-- `research_pipeline/run_experiment.py` — original 70/15/15-ish holdout experiment and data preparation (unchanged from the paper archive).
+- `research_pipeline/run_experiment.py` — original holdout experiment and data preparation (unchanged from the paper archive).
 - `research_pipeline/run_validation.py` — original seven-fold employer-grouped validation script (unchanged from the paper archive).
 - `evidence/validation_results.json`, `evidence/confusion_matrix.png` — **previously recorded out-of-fold results** (not derived from the final full-data model).
 - `tests/test_model_runtime.py` — preprocessing and real-model inference test, run after dependencies have been installed.
@@ -61,3 +61,19 @@ Input: `Python, SQL, Pandas, Excel, Power BI`.
 ## Optional external validation materials
 
 `research_pipeline/external_validation.py` and `evidence/external_results.json` preserve the 300-posting, three-role external study. It requires additional packages in `requirements_external_optional.txt` and separate downloads; they are **not required** to run the live Streamlit prediction app. The external results are stored evidence from the earlier study, not scores produced by a new user's prediction.
+
+
+## Live deployment and recorded tests
+
+App: https://miras-skill-role-predictor.streamlit.app/
+
+Repository: https://github.com/MynzhasM/skill-role-predictor-rnd
+
+Tested in Community Cloud on 7 December 2026, raw model:
+
+- `Python, SQL, Pandas, Excel, Power BI`: Data analysis, 78.28930685865427%.
+- `SIEM, Linux, network security, incident response`: Cybersecurity, 74.02716854958973%.
+
+The second input retains three skill phrases because the paper preprocessing removes `network security` as a role cue. Scores are actual classifier outputs, not calibrated career-fit probabilities. Full rankings and learned feature contributions are preserved in `evidence/live_test_1.json` and `evidence/live_test_2.json`.
+
+`app.py` displays the exact submitted input, lists the five alternative classes and exports model explanations. The research preprocessing and model hyperparameters are unchanged.
