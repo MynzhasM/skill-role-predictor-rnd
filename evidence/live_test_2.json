@@ -1,0 +1,64 @@
+{
+  "input_skills": [
+    "incident response",
+    "linux",
+    "siem"
+  ],
+  "preprocessed_skills": [
+    "incident response",
+    "linux",
+    "siem"
+  ],
+  "model": "raw",
+  "predicted_role": "Cybersecurity",
+  "relative_scores_not_calibrated": [
+    [
+      "Cybersecurity",
+      0.7402716854958973
+    ],
+    [
+      "DevOps / cloud",
+      0.1024765283411889
+    ],
+    [
+      "Data analysis",
+      0.044852013648892734
+    ],
+    [
+      "Data science / ML",
+      0.037906174909025044
+    ],
+    [
+      "Frontend development",
+      0.03789110920818593
+    ],
+    [
+      "Backend development",
+      0.036602488396810205
+    ]
+  ],
+  "matched_features": 5,
+  "feature_contributions": [
+    [
+      "incident",
+      0.5269008772711774
+    ],
+    [
+      "response",
+      0.49602652015243975
+    ],
+    [
+      "siem",
+      0.47546532508335987
+    ],
+    [
+      "incident response",
+      0.4522050333701979
+    ],
+    [
+      "linux",
+      0.07911200138460242
+    ]
+  ],
+  "source_revision": "e15eb6d87ca62c3fd12379b9e52c388cf001adee"
+}
