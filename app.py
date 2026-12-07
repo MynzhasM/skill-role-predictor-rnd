@@ -22,7 +22,7 @@ from model_runtime import (
 
 st.set_page_config(
     page_title='Skill-Based Job Role Predictor',
-    page_icon='??',
+    page_icon='🧭',
     layout='wide',
     initial_sidebar_state='expanded',
 )
@@ -41,12 +41,12 @@ st.markdown("""
 
 EXAMPLES = {
     'Custom skills': None,
-    'Data analyst - Python / SQL / Power BI': 'Python, SQL, Pandas, Excel, Power BI, Tableau',
-    'Backend developer - Python / APIs / databases': 'Python, Django, PostgreSQL, REST API, Docker, Git',
-    'Frontend developer - JS / React / CSS': 'JavaScript, TypeScript, React, HTML, CSS, Redux',
-    'Cybersecurity - SIEM / networks / Linux': 'SIEM, SOC monitoring, network security, Linux, intrusion detection, incident response',
-    'Data scientist / ML - Python / modeling': 'Python, Scikit-learn, Pandas, Machine Learning, TensorFlow, Statistics',
-    'DevOps / cloud - AWS / Kubernetes / CI/CD': 'AWS, Kubernetes, Docker, Terraform, CI/CD, Linux',
+    'Data analyst — Python / SQL / Power BI': 'Python, SQL, Pandas, Excel, Power BI, Tableau',
+    'Backend developer — Python / APIs / databases': 'Python, Django, PostgreSQL, REST API, Docker, Git',
+    'Frontend developer — JS / React / CSS': 'JavaScript, TypeScript, React, HTML, CSS, Redux',
+    'Cybersecurity — SIEM / networks / Linux': 'SIEM, SOC monitoring, network security, Linux, intrusion detection, incident response',
+    'Data scientist / ML — Python / modeling': 'Python, Scikit-learn, Pandas, Machine Learning, TensorFlow, Statistics',
+    'DevOps / cloud — AWS / Kubernetes / CI/CD': 'AWS, Kubernetes, Docker, Terraform, CI/CD, Linux',
 }
 
 
@@ -72,8 +72,8 @@ def measured_metrics():
 report = measured_metrics()
 
 with st.sidebar:
-    st.markdown('## ?? Role Predictor')
-    st.caption('Mini-R&D prototype � Assignments 10-11  Assignment 14')
+    st.markdown('## 🧭 Role Predictor')
+    st.caption('Mini-R&D prototype · Assignments 10–11 → Assignment 14')
     st.divider()
     st.markdown('**Model status**')
     if WEIGHTS.exists() and METADATA.exists():
@@ -94,7 +94,7 @@ with st.sidebar:
     m1, m2 = st.columns(2)
     m1.metric('Accuracy', f"{report['primary']['raw']['accuracy']:.1%}")
     m2.metric('Macro-F1', f"{report['primary']['raw']['macro_f1']:.1%}")
-    st.caption(f"{report['final_rows']:,} postings � {report['employer_groups']:,} employers � 6 role families")
+    st.caption(f"{report['final_rows']:,} postings · {report['employer_groups']:,} employers · 6 role families")
     with st.expander('Research methodology and evidence'):
         st.write('**Model:** TF-IDF word + word-pair features, balanced Logistic Regression.')
         st.write('**Data:** Tech Jobs Index; publicly available job postings, fixed revision and SHA-256 checksums.')
@@ -103,16 +103,16 @@ with st.sidebar:
         st.caption('This deployed model is refitted on all 1,539 labeled examples. The displayed validation statistics were measured separately on held-out folds.')
         st.link_button('Source dataset', 'https://huggingface.co/datasets/srish327/tech-jobs-index', use_container_width=True)
 
-st.markdown('<div class="hero-label">RESEARCH  PROTOTYPE</div>', unsafe_allow_html=True)
+st.markdown('<div class="hero-label">RESEARCH → PROTOTYPE</div>', unsafe_allow_html=True)
 st.markdown('<div class="hero-head">Find an IT role from your skills.</div>', unsafe_allow_html=True)
-st.markdown('<div class="hero-sub">Enter technologies you know. A trained TF-IDF + Logistic Regression classifier maps your skill list to one of six IT job families - with alternative predictions and an explanation of matched features.</div>', unsafe_allow_html=True)
+st.markdown('<div class="hero-sub">Enter technologies you know. A trained TF-IDF + Logistic Regression classifier maps your skill list to one of six IT job families — with alternative predictions and an explanation of matched features.</div>', unsafe_allow_html=True)
 
 left, right = st.columns([1.22, 0.78], gap='large')
 
 with left:
-    st.subheader('01 � Enter your technical skills')
+    st.subheader('01 · Enter your technical skills')
     if 'typed_skills' not in st.session_state:
-        st.session_state.typed_skills = EXAMPLES['Data analyst - Python / SQL / Power BI']
+        st.session_state.typed_skills = EXAMPLES['Data analyst — Python / SQL / Power BI']
     st.selectbox(
         'Try a prepared input',
         options=list(EXAMPLES),
@@ -137,12 +137,12 @@ with left:
 
 with right:
     st.subheader('How it works')
-    st.markdown('**1. Input** - a list of skills supplied by the user.')
-    st.markdown('**2. Preprocess** - clean text and optionally standardize skill aliases.')
-    st.markdown('**3. TF-IDF** - convert word and adjacent-word features into numerical vectors.')
-    st.markdown('**4. Classifier** - balanced multinomial Logistic Regression predicts six roles.')
-    st.markdown('**5. Output** - top role, alternative scores, and influential matched features.')
-    st.info('A predicted role describes similarity to patterns in job postings. It is not an assessment of your ability or a guarantee of career suitability.', icon='??')
+    st.markdown('**1. Input** — a list of skills supplied by the user.')
+    st.markdown('**2. Preprocess** — clean text and optionally standardize skill aliases.')
+    st.markdown('**3. TF-IDF** — convert word and adjacent-word features into numerical vectors.')
+    st.markdown('**4. Classifier** — balanced multinomial Logistic Regression predicts six roles.')
+    st.markdown('**5. Output** — top role, alternative scores, and influential matched features.')
+    st.info('A predicted role describes similarity to patterns in job postings. It is not an assessment of your ability or a guarantee of career suitability.', icon='ℹ️')
 
 if submitted:
     try:
@@ -165,19 +165,19 @@ if 'latest_prediction' in st.session_state:
     res = st.session_state['latest_prediction']
     st.divider()
     st.code(st.session_state['latest_input'], language=None)
-    st.markdown('### 02 � Prediction result')
+    st.markdown('### 02 · Prediction result')
     a, b = st.columns([1, 1], gap='large')
     with a:
         st.caption('TOP PREDICTED JOB FAMILY')
         st.markdown(f'<div class="role-result">{res["role"]}</div>', unsafe_allow_html=True)
         st.metric('Relative model score (not a calibrated probability)', f"{res['ranking'][0][1]:.1%}")
-        st.caption(f"Input skills accepted: {len(res['parsed_skills'])} � Matched TF-IDF features: {res['matched_features']}")
+        st.caption(f"Input skills accepted: {len(res['parsed_skills'])} · Matched TF-IDF features: {res['matched_features']}")
         if res['matched_features'] < 3:
             st.warning('Very few input features were present in training data. Interpret this output cautiously.')
     with b:
         st.markdown('**Alternative roles**')
         for name, score in res['ranking'][1:]:
-            st.text(f'{name} � {score:.1%}')
+            st.text(f'{name} · {score:.1%}')
             st.progress(max(0., min(1., score)))
     with st.expander('Why this prediction? Inspect learned features', expanded=True):
         if res['feature_contributions']:
@@ -203,7 +203,7 @@ if 'latest_prediction' in st.session_state:
                        mime='application/json')
 
 st.divider()
-st.markdown('### 03 � What our paper actually evaluated')
+st.markdown('### 03 · What our paper actually evaluated')
 st.write('The paper measured performance on withheld employers. This app demonstrates inference using the same feature engineering and classifier refitted on the entire cleaned dataset. It does not establish that the predicted role is a good personal career choice.')
 exp1, exp2, exp3 = st.columns(3)
 exp1.metric('Raw accuracy', f"{report['primary']['raw']['accuracy']:.2%}")
