@@ -1,0 +1,68 @@
+{
+  "input_skills": [
+    "excel",
+    "pandas",
+    "power bi",
+    "python",
+    "sql"
+  ],
+  "preprocessed_skills": [
+    "excel",
+    "pandas",
+    "power bi",
+    "python",
+    "sql"
+  ],
+  "model": "raw",
+  "predicted_role": "Data analysis",
+  "relative_scores_not_calibrated": [
+    [
+      "Data analysis",
+      0.7828930685865427
+    ],
+    [
+      "Data science / ML",
+      0.07058320414696308
+    ],
+    [
+      "DevOps / cloud",
+      0.04913467237825385
+    ],
+    [
+      "Backend development",
+      0.03645215892591207
+    ],
+    [
+      "Cybersecurity",
+      0.03498998700134991
+    ],
+    [
+      "Frontend development",
+      0.02594690896097832
+    ]
+  ],
+  "matched_features": 7,
+  "feature_contributions": [
+    [
+      "excel",
+      0.7523217606464001
+    ],
+    [
+      "bi",
+      0.5122220420363126
+    ],
+    [
+      "power",
+      0.4107357900816659
+    ],
+    [
+      "sql",
+      0.3963847285609928
+    ],
+    [
+      "power bi",
+      0.35404744472911853
+    ]
+  ],
+  "source_revision": "e15eb6d87ca62c3fd12379b9e52c388cf001adee"
+}
