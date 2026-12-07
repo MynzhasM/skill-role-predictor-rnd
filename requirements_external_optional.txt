@@ -1,0 +1,4 @@
+# Optional: to reproduce the separate 300-posting external validation experiment.
+# Install requirements.txt first. These aren't needed for the Streamlit MVP.
+onnxruntime==1.23.2
+tokenizers==0.22.0

@@ -1,0 +1,515 @@
+{
+  "dataset_revision": "e15eb6d87ca62c3fd12379b9e52c388cf001adee",
+  "source_checksums": {
+    "jobs.parquet": "fdc24982b3ba488492c1b35201a6b7e9709290763b0744b8947d04083834569a",
+    "skills.json": "18d9367ef0b0026436beef617c06082590736b2b9f9f27652baa98e0da6739c2"
+  },
+  "source_rows": 7817,
+  "mapped_rows": 1736,
+  "eligible_rows": 1713,
+  "duplicate_conflict_rows": 15,
+  "final_rows": 1539,
+  "employer_groups": 1066,
+  "folds": 7,
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "primary_seed": 42,
+  "figure_model": "raw",
+  "primary": {
+    "majority": {
+      "accuracy": 0.24301494476933072,
+      "macro_precision": 0.040502490794888456,
+      "macro_recall": 0.16666666666666666,
+      "macro_f1": 0.06516814776093396,
+      "correct": 374
+    },
+    "raw": {
+      "accuracy": 0.8778427550357375,
+      "macro_precision": 0.863437719757191,
+      "macro_recall": 0.8568349231514004,
+      "macro_f1": 0.8590618736415596,
+      "correct": 1351
+    },
+    "normalized": {
+      "accuracy": 0.8752436647173489,
+      "macro_precision": 0.8605291678306876,
+      "macro_recall": 0.8547623149126414,
+      "macro_f1": 0.8567441624170437,
+      "correct": 1347
+    },
+    "character": {
+      "accuracy": 0.8680961663417803,
+      "macro_precision": 0.8491994587923791,
+      "macro_recall": 0.8520899916494585,
+      "macro_f1": 0.8496577207278264,
+      "correct": 1336
+    }
+  },
+  "per_seed": {
+    "42": {
+      "majority": {
+        "accuracy": 0.24301494476933072,
+        "macro_precision": 0.040502490794888456,
+        "macro_recall": 0.16666666666666666,
+        "macro_f1": 0.06516814776093396,
+        "correct": 374
+      },
+      "raw": {
+        "accuracy": 0.8778427550357375,
+        "macro_precision": 0.863437719757191,
+        "macro_recall": 0.8568349231514004,
+        "macro_f1": 0.8590618736415596,
+        "correct": 1351
+      },
+      "normalized": {
+        "accuracy": 0.8752436647173489,
+        "macro_precision": 0.8605291678306876,
+        "macro_recall": 0.8547623149126414,
+        "macro_f1": 0.8567441624170437,
+        "correct": 1347
+      },
+      "character": {
+        "accuracy": 0.8680961663417803,
+        "macro_precision": 0.8491994587923791,
+        "macro_recall": 0.8520899916494585,
+        "macro_f1": 0.8496577207278264,
+        "correct": 1336
+      }
+    },
+    "123": {
+      "majority": {
+        "accuracy": 0.24301494476933072,
+        "macro_precision": 0.040502490794888456,
+        "macro_recall": 0.16666666666666666,
+        "macro_f1": 0.06516814776093396,
+        "correct": 374
+      },
+      "raw": {
+        "accuracy": 0.8726445743989604,
+        "macro_precision": 0.8574413729307698,
+        "macro_recall": 0.8500805555248089,
+        "macro_f1": 0.8525592782263628,
+        "correct": 1343
+      },
+      "normalized": {
+        "accuracy": 0.8726445743989604,
+        "macro_precision": 0.8598918704327859,
+        "macro_recall": 0.8543002313749134,
+        "macro_f1": 0.8560643648254632,
+        "correct": 1343
+      },
+      "character": {
+        "accuracy": 0.8687459389213775,
+        "macro_precision": 0.8483542354715886,
+        "macro_recall": 0.8513930370589963,
+        "macro_f1": 0.8486318154912885,
+        "correct": 1337
+      }
+    },
+    "2026": {
+      "majority": {
+        "accuracy": 0.24301494476933072,
+        "macro_precision": 0.040502490794888456,
+        "macro_recall": 0.16666666666666666,
+        "macro_f1": 0.06516814776093396,
+        "correct": 374
+      },
+      "raw": {
+        "accuracy": 0.8778427550357375,
+        "macro_precision": 0.8666893148802677,
+        "macro_recall": 0.8595121538934101,
+        "macro_f1": 0.8619346003789591,
+        "correct": 1351
+      },
+      "normalized": {
+        "accuracy": 0.8719948018193632,
+        "macro_precision": 0.8604554880365466,
+        "macro_recall": 0.8529835555277211,
+        "macro_f1": 0.8555224943883446,
+        "correct": 1342
+      },
+      "character": {
+        "accuracy": 0.8706952566601689,
+        "macro_precision": 0.855358882338726,
+        "macro_recall": 0.8564144675269637,
+        "macro_f1": 0.8546201265882774,
+        "correct": 1340
+      }
+    }
+  },
+  "per_role_primary": {
+    "majority": {
+      "Backend development": {
+        "support": 133,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "Cybersecurity": {
+        "support": 355,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "Data analysis": {
+        "support": 283,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "Data science / ML": {
+        "support": 286,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "DevOps / cloud": {
+        "support": 374,
+        "precision": 0.24301494476933072,
+        "recall": 1.0,
+        "f1": 0.3910088865656038
+      },
+      "Frontend development": {
+        "support": 108,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "raw": {
+      "Backend development": {
+        "support": 133,
+        "precision": 0.75,
+        "recall": 0.7443609022556391,
+        "f1": 0.7471698113207547
+      },
+      "Cybersecurity": {
+        "support": 355,
+        "precision": 0.9333333333333333,
+        "recall": 0.9070422535211268,
+        "f1": 0.92
+      },
+      "Data analysis": {
+        "support": 283,
+        "precision": 0.7951070336391437,
+        "recall": 0.9187279151943463,
+        "f1": 0.8524590163934426
+      },
+      "Data science / ML": {
+        "support": 286,
+        "precision": 0.9261992619926199,
+        "recall": 0.8776223776223776,
+        "f1": 0.9012567324955116
+      },
+      "DevOps / cloud": {
+        "support": 374,
+        "precision": 0.9146005509641874,
+        "recall": 0.8877005347593583,
+        "f1": 0.9009497964721845
+      },
+      "Frontend development": {
+        "support": 108,
+        "precision": 0.8613861386138614,
+        "recall": 0.8055555555555556,
+        "f1": 0.8325358851674641
+      }
+    },
+    "normalized": {
+      "Backend development": {
+        "support": 133,
+        "precision": 0.7407407407407407,
+        "recall": 0.7518796992481203,
+        "f1": 0.746268656716418
+      },
+      "Cybersecurity": {
+        "support": 355,
+        "precision": 0.9226361031518625,
+        "recall": 0.9070422535211268,
+        "f1": 0.9147727272727273
+      },
+      "Data analysis": {
+        "support": 283,
+        "precision": 0.8125,
+        "recall": 0.9187279151943463,
+        "f1": 0.8623548922056384
+      },
+      "Data science / ML": {
+        "support": 286,
+        "precision": 0.9261992619926199,
+        "recall": 0.8776223776223776,
+        "f1": 0.9012567324955116
+      },
+      "DevOps / cloud": {
+        "support": 374,
+        "precision": 0.9010989010989011,
+        "recall": 0.8770053475935828,
+        "f1": 0.8888888888888888
+      },
+      "Frontend development": {
+        "support": 108,
+        "precision": 0.86,
+        "recall": 0.7962962962962963,
+        "f1": 0.8269230769230769
+      }
+    },
+    "character": {
+      "Backend development": {
+        "support": 133,
+        "precision": 0.723404255319149,
+        "recall": 0.7669172932330827,
+        "f1": 0.7445255474452555
+      },
+      "Cybersecurity": {
+        "support": 355,
+        "precision": 0.9373134328358209,
+        "recall": 0.8845070422535212,
+        "f1": 0.9101449275362319
+      },
+      "Data analysis": {
+        "support": 283,
+        "precision": 0.7981366459627329,
+        "recall": 0.9081272084805654,
+        "f1": 0.8495867768595041
+      },
+      "Data science / ML": {
+        "support": 286,
+        "precision": 0.9070631970260223,
+        "recall": 0.8531468531468531,
+        "f1": 0.8792792792792793
+      },
+      "DevOps / cloud": {
+        "support": 374,
+        "precision": 0.9068493150684932,
+        "recall": 0.8850267379679144,
+        "f1": 0.8958051420838972
+      },
+      "Frontend development": {
+        "support": 108,
+        "precision": 0.822429906542056,
+        "recall": 0.8148148148148148,
+        "f1": 0.8186046511627907
+      }
+    }
+  },
+  "confusion_matrix_order": [
+    "Backend development",
+    "Cybersecurity",
+    "Data analysis",
+    "Data science / ML",
+    "DevOps / cloud",
+    "Frontend development"
+  ],
+  "primary_confusion_matrices": {
+    "majority": [
+      [
+        0,
+        0,
+        0,
+        0,
+        133,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        355,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        283,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        286,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        374,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        108,
+        0
+      ]
+    ],
+    "raw": [
+      [
+        99,
+        0,
+        6,
+        4,
+        10,
+        14
+      ],
+      [
+        2,
+        322,
+        15,
+        2,
+        14,
+        0
+      ],
+      [
+        3,
+        4,
+        260,
+        12,
+        4,
+        0
+      ],
+      [
+        2,
+        5,
+        26,
+        251,
+        2,
+        0
+      ],
+      [
+        17,
+        11,
+        13,
+        1,
+        332,
+        0
+      ],
+      [
+        9,
+        3,
+        7,
+        1,
+        1,
+        87
+      ]
+    ],
+    "normalized": [
+      [
+        100,
+        0,
+        5,
+        4,
+        12,
+        12
+      ],
+      [
+        2,
+        322,
+        12,
+        2,
+        16,
+        1
+      ],
+      [
+        3,
+        4,
+        260,
+        12,
+        4,
+        0
+      ],
+      [
+        2,
+        6,
+        25,
+        251,
+        2,
+        0
+      ],
+      [
+        19,
+        14,
+        11,
+        1,
+        328,
+        1
+      ],
+      [
+        9,
+        3,
+        7,
+        1,
+        2,
+        86
+      ]
+    ],
+    "character": [
+      [
+        102,
+        1,
+        6,
+        5,
+        5,
+        14
+      ],
+      [
+        3,
+        314,
+        14,
+        4,
+        19,
+        1
+      ],
+      [
+        5,
+        3,
+        257,
+        15,
+        3,
+        0
+      ],
+      [
+        5,
+        3,
+        26,
+        244,
+        6,
+        2
+      ],
+      [
+        16,
+        12,
+        12,
+        1,
+        331,
+        2
+      ],
+      [
+        10,
+        2,
+        7,
+        0,
+        1,
+        88
+      ]
+    ]
+  },
+  "paired_employer_bootstrap_normalized_minus_raw_95pct": [
+    -0.011196033802934513,
+    0.006262603517248486
+  ],
+  "paired_employer_bootstrap_character_minus_raw_95pct": [
+    -0.023797805823683536,
+    0.0048889607464088205
+  ]
+}
